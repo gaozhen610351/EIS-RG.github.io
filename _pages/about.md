@@ -9,7 +9,12 @@ redirect_from:
 
 
 ### 🔥 <span style="color: #8A2BE2;" size=1000>**News 最新动态:**</span>
-✅**1.边缘智能期刊和会议:** <br />
+✅**1.边缘智能:** <br />
+✅**1.1.研究方向:** <br />
+Edge Intelligence: Federated learning, Split learning, Edge inference, Mobile edge computing <br />
+Applications of Edge AI: On-device large language models (LLMs), Mobile health <br />
+Security and privacy in ML: Privacy-preserving edge learning, Security and privacy in LLMs<br />
+✅**1.2.期刊和会议:** <br />
 [1] Nature子刊：Nature Machine Intelligence, Nature Communications<br />
 [2] CCF-A会议：SIGCOMM, MobiCom, INFOCOM, NSDI, EuroSys<br />
 [3] CCF-B会议：ICDCS, MobiHoc<br />
