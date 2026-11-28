@@ -29,6 +29,8 @@ redirect_from:
 <span style="color: #dd0000;" size=10>[**11/2026**]</span> <br />
 [1] GCG-MAMAC: Graph Multi-Agent Meta RL for Distributed Dependency-Aware Task Offloading and Service Caching in Cloudlet-Based MEC, IEEE Transactions on Mobile Computing (TMC) (CCF A, 中科院一区), 2026.11.19 提交, **学生一作**.<br />
 [2] Gradient Direction-aware Strain Gaussian Splatting for 4D Endoscopic Deformable Tissue Reconstruction, CVPR (CCF A), 2026.11.17 提交, **学生一作**.<br />
+[3] CQGC-MARL: Reinforcement Learning for Decentralized Multi-Autonomous Surface Vehicles Navigation in Congested Waters, IEEE Transactions on Mobile Computing (TMC) (CCF A, 中科院一区), 2026.11.27 提交, **学生一作**.<br />
+[4] GCOAC: Reinforcement Learning for Robot Navigation with Collision Avoidance in Partially Observable Crowded Environments, IEEE Transactions on Mobile Computing (TMC) (CCF A, 中科院一区), 2026.11.28 提交, **学生一作**.<br />
 <span style="color: #dd0000;" size=10>[**10/2026**]</span> <br />
 [1] CECSM: Multi-Agent Deep ReinforcementLearning for DNN Inference in PartiallyObservable Dynamic Mobile Edge Computing, IEEE Transactions on Mobile Computing (TMC) (CCF A, 中科院一区), 2026.10.30 提交, **学生一作**.<br />
 <span style="color: #dd0000;" size=10>[**08/2026**]</span> <br />
