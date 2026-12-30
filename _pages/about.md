@@ -37,7 +37,7 @@ Security and privacy in ML: Privacy-preserving edge learning, Security and priva
 ✅**4.智慧林业:** <br />
 ✅**4.1.UAV林火检测, 任务调度** <br />
 ✅**4.2.智慧林业期刊和会议:** <br />
-TMC, TASE
+TMC, TASE<br />
 ✅**5.在审论文:**  ![avatar](https://shen-hang.github.io//images/new.jpg)<br />
 <span style="color: #dd0000;" size=10>[**12/2026**]</span> <br />
 [1] ACLG-MAAC: MARL for Joint Model Caching and Request Routing in Partially Observable Dynamic MEC Systems, IEEE Transactions on Networking (ToN) (CCF A, 中科院三区), 2026.12.26 提交, **学生一作**.<br />
