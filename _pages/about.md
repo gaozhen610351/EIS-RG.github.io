@@ -20,20 +20,29 @@ Security and privacy in ML: Privacy-preserving edge learning, Security and priva
 [3] CCF-B会议：ICDCS, MobiHoc<br />
 [3] CCF-A期刊：JSAC, TMC, TON,  TSC, TPDS, TC, TPDS<br />
 [4] CCF-B期刊：TWC, TCOM, TCC<br />
-✅**2.机器人和无人机期刊和会议:** <br />
+✅**2.机器人和无人机:** <br />
+✅**2.1.机器人/无人机轨迹规划、导航:** <br />
+✅**2.2. 机器人和无人机期刊和会议:** <br />
 [1] CCF-B会议：ICRA, IROS, RSS<br />
 [2] CCF-B期刊：TRO, TASE<br />
 [3] 瞄准真实企业岗位需求，使学生获得真实技能，例如：微分智飞, https://www.diffrobot.com/。<br />
-✅**3.智慧医疗期刊和会议:** <br />
+✅**3.智慧医疗:** <br />
+✅**3.1.胶质瘤医学图像分割和三维重建，致力于解决企业核心痛点问题的创新研究。** <br />
+✅**3.2.智慧医疗期刊和会议:** <br />
 [1] CCF-A会议：AAAI, CVPR<br />
 [2] CCF-B会议：MICCAI, IJCAI<br />
 [3] CCF-A期刊：TPAMI<br />
 [4] CCF-B期刊：TMI<br />
-胶质瘤医学图像分割和三维重建，致力于解决企业核心痛点问题的创新研究。<br />
-✅**4.在审论文:**  ![avatar](https://shen-hang.github.io//images/new.jpg)<br />
+<br />
+✅**4.智慧林业:** <br />
+✅**4.1.UAV林火检测, 任务调度** <br />
+✅**4.2.智慧林业期刊和会议:** <br />
+TMC, TASE
+✅**5.在审论文:**  ![avatar](https://shen-hang.github.io//images/new.jpg)<br />
 <span style="color: #dd0000;" size=10>[**12/2026**]</span> <br />
 [1] ACLG-MAAC: MARL for Joint Model Caching and Request Routing in Partially Observable Dynamic MEC Systems, IEEE Transactions on Networking (ToN) (CCF A, 中科院三区), 2026.12.26 提交, **学生一作**.<br />
 [2] CRSC-SMAAC: MARL for Multi-Robot Trajectory Planning under Partial Observability and Collision Constraints, IEEE Transactions on Mobile Computing (TMC) (CCF A, 中科院一区), 2026.12.27 提交, **学生一作**.<br />
+[3] POCSR-MAAC: MARL for Collision-Constrained Multi-Robot Cooperative Navigation under Partial Observability, IEEE Transactions on Mobile Computing (TMC) (CCF A, 中科院一区), 2026.12.30 提交, **学生一作**.<br />
 <span style="color: #dd0000;" size=10>[**11/2026**]</span> <br />
 [1] GCG-MAMAC: Graph Multi-Agent Meta RL for Distributed Dependency-Aware Task Offloading and Service Caching in Cloudlet-Based MEC, IEEE Transactions on Mobile Computing (TMC) (CCF A, 中科院一区), 2026.11.19 提交, **学生一作**.<br />
 [2] Gradient Direction-aware Strain Gaussian Splatting for 4D Endoscopic Deformable Tissue Reconstruction, CVPR (CCF A), 2026.11.17 提交, **学生一作**.<br />
