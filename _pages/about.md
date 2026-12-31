@@ -33,7 +33,6 @@ Security and privacy in ML: Privacy-preserving edge learning, Security and priva
 [2] CCF-B会议：MICCAI, IJCAI<br />
 [3] CCF-A期刊：TPAMI<br />
 [4] CCF-B期刊：TMI<br />
-<br />
 ✅**4.智慧林业:** <br />
 ✅**4.1.UAV林火检测, 任务调度** <br />
 ✅**4.2.智慧林业期刊和会议:** <br />
