@@ -12,7 +12,7 @@ redirect_from:
 ✅**1.边缘智能:** <br />
 ✅**1.1.Edge Intelligence: Federated learning, Split learning, Edge inference, Mobile edge computing <
 Applications of Edge AI: On-device large language models (LLMs), Mobile health 
-Security and privacy in ML: Privacy-preserving edge learning, Security and privacy in LLMs**
+Security and privacy in ML: Privacy-preserving edge learning, Security and privacy in LLMs** <br />
 ✅**1.2.期刊和会议:** <br />
 [1] Nature子刊：Nature Machine Intelligence, Nature Communications<br />
 [2] CCF-A会议：SIGCOMM, MobiCom, INFOCOM, NSDI, EuroSys<br />
@@ -20,7 +20,7 @@ Security and privacy in ML: Privacy-preserving edge learning, Security and priva
 [3] CCF-A期刊：JSAC, TMC, TON,  TSC, TPDS, TC, TPDS<br />
 [4] CCF-B期刊：TWC, TCOM, TCC<br />
 ✅**2.机器人和无人机:** <br />
-✅**2.1.机器人/无人机轨迹规划、导航:** <br />
+✅**2.1.机器人/无人机轨迹规划,导航:** <br />
 ✅**2.2. 机器人和无人机期刊和会议:** <br />
 [1] CCF-B会议：ICRA, IROS, RSS<br />
 [2] CCF-B期刊：TRO, TASE<br />
@@ -33,9 +33,9 @@ Security and privacy in ML: Privacy-preserving edge learning, Security and priva
 [3] CCF-A期刊：TPAMI<br />
 [4] CCF-B期刊：TMI<br />
 ✅**4.智慧林业:** <br />
-✅**4.1.UAV林火检测, 任务调度** <br />
+✅**4.1.UAV林火检测,无人机任务调度,树木分割** <br />
 ✅**4.2.智慧林业期刊和会议:** <br />
-TMC, TASE<br />
+TMC, TASE, TWC <br />
 ✅**5.在审论文:**  ![avatar](https://shen-hang.github.io//images/new.jpg)<br />
 <span style="color: #dd0000;" size=10>[**12/2026**]</span> <br />
 [1] ACLG-MAAC: MARL for Joint Model Caching and Request Routing in Partially Observable Dynamic MEC Systems, IEEE Transactions on Networking (ToN) (CCF A, 中科院三区), 2026.12.26 提交, **学生一作**.<br />
